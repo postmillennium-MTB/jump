@@ -14,3 +14,9 @@ JBike6 calculates the eigenvalues (i.e., perturbation-growth exponents: λ in so
 http://ruina.tam.cornell.edu/research/topics/bicycle_mechanics/JBike6_web_folder/index.htm
 The equations used in JBike6 are benchmarked exhaustively in a this paper: 
 http://ruina.tam.cornell.edu/research/topics/bicycle_mechanics/*FinalBicyclePaperv45wAppendix.pdf
+
+## License
+
+© 2026 Post Millennium Renaissance. All rights reserved. Patent documents and third-party images are not covered.
+
+Code, data, studies and images by others stay with their owners, under their own licenses. See [LICENSE](LICENSE).
